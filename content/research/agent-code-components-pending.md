@@ -1,6 +1,6 @@
 # agent-code-components 来源观察记录
 
-自动检测时间：2026-11-23T10:45:11.259Z
+自动检测时间：2026-11-30T11:34:06.094Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,7 +8,7 @@
 
 ## 待核对变化
 
-- [e2b-dev/E2B packages/python-sdk/e2b/sandbox_sync/commands/command.py](https://github.com/e2b-dev/E2B/compare/df6c368152b067512702fc677952c0fc4e13c2f0...08c4eeba6d08413779ec3fa5e7ac0edf3f608b33)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [e2b-dev/E2B packages/python-sdk/e2b/sandbox_sync/commands/command.py](https://github.com/e2b-dev/E2B/compare/df6c368152b067512702fc677952c0fc4e13c2f0...3e8e08455a48dbe97b35deca6bdf935a89d070bd)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

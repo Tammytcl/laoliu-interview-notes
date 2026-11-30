@@ -1,14 +1,15 @@
 # infra-checkpoint-formats 来源观察记录
 
-自动检测时间：2026-11-23T10:45:04.960Z
+自动检测时间：2026-11-30T11:34:01.030Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
-观察 2 个来源条目；待核对 1 项；本轮失败 0 项。未观察的网页仍需在整理任务中核查。
+观察 2 个来源条目；待核对 2 项；本轮失败 0 项。未观察的网页仍需在整理任务中核查。
 
 ## 待核对变化
 
-- [固定格式说明](https://github.com/safetensors/safetensors/compare/e246a2560645b7525f5775669ed816eb57c5bcc8...11319d360db5170565db914601fbf375762bf8eb)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [固定格式说明](https://github.com/safetensors/safetensors/compare/e246a2560645b7525f5775669ed816eb57c5bcc8...96ad0374955c25d82ce2ed588278ab955357a3a8)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Lightning固定checkpoint教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...1728886abad2128b7500ddb5367626d5beeb5302)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

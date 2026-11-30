@@ -1,19 +1,19 @@
 {
   "version": 1,
   "topicId": "infra-mtp-training",
-  "checkedAt": "2026-11-23T10:45:06.553Z",
+  "checkedAt": "2026-11-30T11:34:02.288Z",
   "observations": {
     "infra-mtp-training-source-05": {
-      "checkedAt": "2026-11-23T10:45:06.553Z",
-      "lastSuccessAt": "2026-11-23T10:45:06.553Z",
+      "checkedAt": "2026-11-30T11:34:02.288Z",
+      "lastSuccessAt": "2026-11-30T11:34:02.288Z",
       "status": "ok",
-      "revision": "179ebd9896cff5fddc27f622649ff4c99ed5c733",
+      "revision": "baf1dbedbdfdd45ef1f77740c7a9752b520998c0",
       "sha256": "7deba77bb78b98bdc4e4356dce14dc29abde6d311bc48738b491f064c7eb3540",
       "pendingReview": true
     },
     "infra-mtp-training-source-07": {
-      "checkedAt": "2026-11-23T10:45:06.553Z",
-      "lastSuccessAt": "2026-11-23T10:45:06.553Z",
+      "checkedAt": "2026-11-30T11:34:02.288Z",
+      "lastSuccessAt": "2026-11-30T11:34:02.288Z",
       "status": "ok",
       "revision": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
       "sha256": "0d2be8b8c9cb98f3f503f9aa029d1f2907282e68c7cf9429f9f6759ec52c8b23",

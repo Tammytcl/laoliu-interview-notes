@@ -1,20 +1,20 @@
 {
   "version": 1,
   "topicId": "infra-checkpoint-formats",
-  "checkedAt": "2026-11-23T10:45:04.960Z",
+  "checkedAt": "2026-11-30T11:34:01.030Z",
   "observations": {
     "infra-checkpoint-formats-source-12": {
-      "checkedAt": "2026-11-23T10:45:04.960Z",
-      "lastSuccessAt": "2026-11-23T10:45:04.960Z",
+      "checkedAt": "2026-11-30T11:34:01.030Z",
+      "lastSuccessAt": "2026-11-30T11:34:01.030Z",
       "status": "ok",
-      "revision": "84df182f50ab34301aabb3c0eb4031815bfb413d",
-      "pendingReview": false
+      "revision": "1728886abad2128b7500ddb5367626d5beeb5302",
+      "pendingReview": true
     },
     "infra-checkpoint-formats-source-03": {
-      "checkedAt": "2026-11-23T10:45:04.960Z",
-      "lastSuccessAt": "2026-11-23T10:45:04.960Z",
+      "checkedAt": "2026-11-30T11:34:01.030Z",
+      "lastSuccessAt": "2026-11-30T11:34:01.030Z",
       "status": "ok",
-      "revision": "11319d360db5170565db914601fbf375762bf8eb",
+      "revision": "96ad0374955c25d82ce2ed588278ab955357a3a8",
       "pendingReview": true
     }
   }

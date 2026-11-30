@@ -1,13 +1,13 @@
 {
   "version": 1,
   "topicId": "infra-zero-deepspeed",
-  "checkedAt": "2026-11-23T10:45:05.336Z",
+  "checkedAt": "2026-11-30T11:34:01.443Z",
   "observations": {
     "infra-zero-deepspeed-source-08": {
-      "checkedAt": "2026-11-23T10:45:05.336Z",
-      "lastSuccessAt": "2026-11-23T10:45:05.336Z",
+      "checkedAt": "2026-11-30T11:34:01.443Z",
+      "lastSuccessAt": "2026-11-30T11:34:01.443Z",
       "status": "ok",
-      "revision": "991375804cc21fa7973c7a0efc1fa789ba67ebd5",
+      "revision": "c5423193a52109a8d12dd506f37a140688d19679",
       "pendingReview": true
     }
   }

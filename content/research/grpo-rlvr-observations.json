@@ -1,13 +1,13 @@
 {
   "version": 1,
   "topicId": "grpo-rlvr",
-  "checkedAt": "2026-11-23T10:45:15.444Z",
+  "checkedAt": "2026-11-30T11:34:09.954Z",
   "observations": {
     "grpo-rlvr-01": {
-      "checkedAt": "2026-11-23T10:45:15.444Z",
-      "lastSuccessAt": "2026-11-23T10:45:15.444Z",
+      "checkedAt": "2026-11-30T11:34:09.954Z",
+      "lastSuccessAt": "2026-11-30T11:34:09.954Z",
       "status": "ok",
-      "revision": "7b6c9cc0e19de780ca52c0c35d5157348955a3dc",
+      "revision": "cc4a859f58bbab984339e570b9d7b8573e25f651",
       "pendingReview": true
     }
   }
