@@ -1,94 +1,94 @@
 {
   "version": 1,
   "topicId": "agent-sandbox-components",
-  "checkedAt": "2026-11-30T11:34:04.373Z",
+  "checkedAt": "2026-12-07T11:32:20.631Z",
   "observations": {
     "agent-sandbox-components-01": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "b242128adddf79e902959889b27462e22d3b2d66911f2e0694a91b798d19b4b0",
       "pendingReview": true
     },
     "agent-sandbox-components-02": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "21670e1a104af9e06adfebba7f1e4714f5f77a65e146924b14d74ec971831dd9",
       "pendingReview": true
     },
     "agent-sandbox-components-04": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "revision": "cf4bd0043f4e3a91847edf1b799343caf74cf182",
+      "revision": "88861296dea0a2271f063ccf2fb219b94c2fe284",
       "sha256": "887faa0f16839b170bc79a098dfe70078a29f45675aa895a6786b76cac310406",
       "pendingReview": true
     },
     "agent-sandbox-components-03": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "revision": "cf4bd0043f4e3a91847edf1b799343caf74cf182",
-      "sha256": "f4751ea498253fdfb96563de5d4f97b2d05ec005e7639c8b37a3571dbb997c26",
+      "revision": "88861296dea0a2271f063ccf2fb219b94c2fe284",
+      "sha256": "ae1ad82f754f4659f7b9734daf98580133639ed0ea3588af5958da5e577ebf86",
       "pendingReview": true
     },
     "agent-sandbox-components-05": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "67e03ffedbea92029807825bbee3531a395fd16fc1ba7661d273e02d68ccb0dc",
       "pendingReview": true
     },
     "agent-sandbox-components-06": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "9b6f890fd1730bba25359d2e08a07253c80e25d6f47da89885bb683f1cc8c5f7",
       "pendingReview": true
     },
     "agent-sandbox-components-09": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "sha256": "c73544c6915ae500ce1199e7e88ae2bc1ac81d6ffb8ab43339e3308c3712a867",
+      "sha256": "03af2b1cef7a3f1f3c7e75dc0432a250a9eaf01c72354d6c0c236dbe3b187309",
       "pendingReview": true
     },
     "agent-sandbox-components-08": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "revision": "3e8e08455a48dbe97b35deca6bdf935a89d070bd",
+      "revision": "bb009687cd184fedbce9d88836efc6a1fe40d968",
       "sha256": "f14554f56fab1b11d74bf8530256765d34592c8105b31e730d5deb4185c41d7a",
       "pendingReview": true
     },
     "agent-sandbox-components-10": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "74d4eab7a456ad60796013a3045b1357a2eb5b28d8d08ccedc1a6889a8f86ec5",
       "pendingReview": true
     },
     "agent-sandbox-components-15": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "revision": "cf4bd0043f4e3a91847edf1b799343caf74cf182",
-      "sha256": "6c29cb091f5f0e5a65266033a44204304643832b141222e1fbffedfe57a1c7c6",
+      "revision": "88861296dea0a2271f063ccf2fb219b94c2fe284",
+      "sha256": "e11c3014ddab41027f882c025a22d7c904f2556cdbb0306a4e70fb0fa875bd0c",
       "pendingReview": true
     },
     "agent-sandbox-components-11": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
       "sha256": "ed1e9e0c9dfb24f5254de9f606d07c31fb6620bf3eabd0d7c13d348a167f49e7",
       "pendingReview": true
     },
     "agent-sandbox-components-14": {
-      "checkedAt": "2026-11-30T11:34:04.373Z",
-      "lastSuccessAt": "2026-11-30T11:34:04.373Z",
+      "checkedAt": "2026-12-07T11:32:20.631Z",
+      "lastSuccessAt": "2026-12-07T11:32:20.631Z",
       "status": "ok",
-      "revision": "17fa3d0171efc6e2708a703dc3f7155f85c447ae",
+      "revision": "59665aacb73cf95969f21d891232b78baa43fd15",
       "sha256": "a18de62e1e1f7e476d679d3796f575086e1f42d7dd21b3af39c206924d01763c",
       "pendingReview": true
     }

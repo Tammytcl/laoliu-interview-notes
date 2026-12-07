@@ -1,11 +1,11 @@
 {
   "version": 1,
   "topicId": "llm-foundations-interview",
-  "checkedAt": "2026-11-30T11:34:09.593Z",
+  "checkedAt": "2026-12-07T11:32:25.794Z",
   "observations": {
     "llm-foundations-interview-01": {
-      "checkedAt": "2026-11-30T11:34:09.593Z",
-      "lastSuccessAt": "2026-11-30T11:34:09.593Z",
+      "checkedAt": "2026-12-07T11:32:25.794Z",
+      "lastSuccessAt": "2026-12-07T11:32:25.794Z",
       "status": "ok",
       "sha256": "7026686674a3227a2f730dbb5766b33754c13d46f3e05f7675e424243cfff3d0",
       "pendingReview": false

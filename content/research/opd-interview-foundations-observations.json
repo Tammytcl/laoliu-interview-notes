@@ -1,20 +1,20 @@
 {
   "version": 1,
   "topicId": "opd-interview-foundations",
-  "checkedAt": "2026-11-30T11:34:08.612Z",
+  "checkedAt": "2026-12-07T11:32:24.669Z",
   "observations": {
     "opd-foundations-verl-20261025": {
-      "checkedAt": "2026-11-30T11:34:08.612Z",
-      "lastSuccessAt": "2026-11-30T11:34:08.612Z",
+      "checkedAt": "2026-12-07T11:32:24.669Z",
+      "lastSuccessAt": "2026-12-07T11:32:24.669Z",
       "status": "ok",
-      "revision": "cc4a859f58bbab984339e570b9d7b8573e25f651",
+      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
       "pendingReview": true
     },
     "opd-foundations-tinker-20261025": {
-      "checkedAt": "2026-11-30T11:34:08.612Z",
-      "lastSuccessAt": "2026-11-30T11:34:08.612Z",
+      "checkedAt": "2026-12-07T11:32:24.669Z",
+      "lastSuccessAt": "2026-12-07T11:32:24.669Z",
       "status": "ok",
-      "revision": "a8e719a50f21290d02e6e53899128ee37d1d2364",
+      "revision": "0820b158d0b71a80b02464a9df129194a383ea96",
       "pendingReview": true
     }
   }

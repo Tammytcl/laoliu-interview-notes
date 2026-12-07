@@ -1,6 +1,6 @@
 # agent-sandbox-components 来源观察记录
 
-自动检测时间：2026-11-30T11:34:04.373Z
+自动检测时间：2026-12-07T11:32:20.631Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -10,16 +10,16 @@
 
 - [Harbor核心对象](https://docs.harborframework.com/core-concepts/index)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [Harbor ATIF](https://docs.harborframework.com/agents/atif)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [harbor-framework/harbor src/harbor/trial/trial.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...cf4bd0043f4e3a91847edf1b799343caf74cf182)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [harbor-framework/harbor src/harbor/models/task/config.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...cf4bd0043f4e3a91847edf1b799343caf74cf182)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [harbor-framework/harbor src/harbor/trial/trial.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...88861296dea0a2271f063ccf2fb219b94c2fe284)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [harbor-framework/harbor src/harbor/models/task/config.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...88861296dea0a2271f063ccf2fb219b94c2fe284)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [Harbor任务配置网页](https://docs.harborframework.com/tasks/configuration)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [Harbor验证与产物](https://docs.harborframework.com/tasks/verifier)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [e2b-dev/E2B packages/python-sdk/e2b/sandbox_sync/commands/command.py](https://github.com/e2b-dev/E2B/compare/df6c368152b067512702fc677952c0fc4e13c2f0...3e8e08455a48dbe97b35deca6bdf935a89d070bd)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [e2b-dev/E2B packages/python-sdk/e2b/sandbox_sync/commands/command.py](https://github.com/e2b-dev/E2B/compare/df6c368152b067512702fc677952c0fc4e13c2f0...bb009687cd184fedbce9d88836efc6a1fe40d968)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [E2B full持久化](https://docs.e2b.dev/sandbox/persistence)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [E2B filesystem-only](https://docs.e2b.dev/sandbox/filesystem-only-snapshots)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [E2B fork](https://docs.e2b.dev/sandbox/fork)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [alibaba/OpenSandbox README.md](https://github.com/alibaba/OpenSandbox/compare/9bc2967b78a9506a9282b0b28dc5db0cb8c50cc0...17fa3d0171efc6e2708a703dc3f7155f85c447ae)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [harbor-framework/harbor src/harbor/environments/e2b.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...cf4bd0043f4e3a91847edf1b799343caf74cf182)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [alibaba/OpenSandbox README.md](https://github.com/alibaba/OpenSandbox/compare/9bc2967b78a9506a9282b0b28dc5db0cb8c50cc0...59665aacb73cf95969f21d891232b78baa43fd15)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [harbor-framework/harbor src/harbor/environments/e2b.py](https://github.com/harbor-framework/harbor/compare/09f5b964f8e5075f7e52fd08c9994dfc80ad5d24...88861296dea0a2271f063ccf2fb219b94c2fe284)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

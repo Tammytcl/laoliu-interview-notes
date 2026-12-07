@@ -1,21 +1,21 @@
 {
   "version": 1,
   "topicId": "agent-code-components",
-  "checkedAt": "2026-11-30T11:34:06.094Z",
+  "checkedAt": "2026-12-07T11:32:22.239Z",
   "observations": {
     "agent-code-components-03": {
-      "checkedAt": "2026-11-30T11:34:06.094Z",
-      "lastSuccessAt": "2026-11-30T11:34:06.094Z",
+      "checkedAt": "2026-12-07T11:32:22.239Z",
+      "lastSuccessAt": "2026-12-07T11:32:22.239Z",
       "status": "ok",
       "revision": "04d809ceab9df28f9adaed044884180159172930",
       "sha256": "9982d90b7566f2f3fa5e9811b475d5e8e2a84e2df80cf3f1e4be6e820b129835",
       "pendingReview": false
     },
     "agent-code-components-02": {
-      "checkedAt": "2026-11-30T11:34:06.094Z",
-      "lastSuccessAt": "2026-11-30T11:34:06.094Z",
+      "checkedAt": "2026-12-07T11:32:22.239Z",
+      "lastSuccessAt": "2026-12-07T11:32:22.239Z",
       "status": "ok",
-      "revision": "3e8e08455a48dbe97b35deca6bdf935a89d070bd",
+      "revision": "bb009687cd184fedbce9d88836efc6a1fe40d968",
       "sha256": "f14554f56fab1b11d74bf8530256765d34592c8105b31e730d5deb4185c41d7a",
       "pendingReview": true
     }

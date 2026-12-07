@@ -1,6 +1,6 @@
 # rl-returns-gae 来源观察记录
 
-自动检测时间：2026-11-30T11:34:06.737Z
+自动检测时间：2026-12-07T11:32:22.963Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -9,7 +9,7 @@
 ## 待核对变化
 
 - [GAE节选](https://github.com/openai/baselines/compare/da997060461e3cbf54ca4dc7a67081a731fb6b3b...ea25b9e8b234e6ee1bca43083f8f3cf974143998)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [GAE实现](https://github.com/verl-project/verl/compare/75879f7f475fd6b64c779f7d9212e45503f58b8f...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [GAE实现](https://github.com/verl-project/verl/compare/75879f7f475fd6b64c779f7d9212e45503f58b8f...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

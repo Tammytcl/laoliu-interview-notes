@@ -1,11 +1,11 @@
 {
   "version": 1,
   "topicId": "post-training-checklist-map",
-  "checkedAt": "2026-11-30T11:34:09.939Z",
+  "checkedAt": "2026-12-07T11:32:26.179Z",
   "observations": {
     "post-training-checklist-map-01": {
-      "checkedAt": "2026-11-30T11:34:09.939Z",
-      "lastSuccessAt": "2026-11-30T11:34:09.939Z",
+      "checkedAt": "2026-12-07T11:32:26.179Z",
+      "lastSuccessAt": "2026-12-07T11:32:26.179Z",
       "status": "ok",
       "sha256": "7026686674a3227a2f730dbb5766b33754c13d46f3e05f7675e424243cfff3d0",
       "pendingReview": false

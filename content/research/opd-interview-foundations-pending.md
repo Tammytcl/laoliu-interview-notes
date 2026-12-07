@@ -1,6 +1,6 @@
 # opd-interview-foundations 来源观察记录
 
-自动检测时间：2026-11-30T11:34:08.612Z
+自动检测时间：2026-12-07T11:32:24.669Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,8 +8,8 @@
 
 ## 待核对变化
 
-- [Tinker OPD训练源码](https://github.com/thinking-machines-lab/tinker-cookbook/compare/54b3cb293038ccf2e49952e46ed5abac7119fdf8...a8e719a50f21290d02e6e53899128ee37d1d2364)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [verl OPD官方文档](https://github.com/verl-project/verl/compare/3c6d9b43b67c74ec343d77874cd8fa6e841523da...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Tinker OPD训练源码](https://github.com/thinking-machines-lab/tinker-cookbook/compare/54b3cb293038ccf2e49952e46ed5abac7119fdf8...0820b158d0b71a80b02464a9df129194a383ea96)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [verl OPD官方文档](https://github.com/verl-project/verl/compare/3c6d9b43b67c74ec343d77874cd8fa6e841523da...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

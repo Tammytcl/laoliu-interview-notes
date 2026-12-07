@@ -1,6 +1,6 @@
 # training-inference-frameworks 来源观察记录
 
-自动检测时间：2026-11-30T11:33:59.331Z
+自动检测时间：2026-12-07T11:32:15.856Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,18 +8,18 @@
 
 ## 待核对变化
 
-- [Megatron-LM](https://github.com/NVIDIA/Megatron-LM/compare/b1a6f076993662664f824d1cb8e81e51cf572b8b...5f9dc817e3354d2a9d6bc747d84d7e1a8f9f8237)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [verl 官方仓库](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [slime 官方仓库](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...e3b669fd1919b12e9c30749cbb11becfd6a271ce)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [示例目录](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Qwen 数学 GRPO 示例](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Qwen3-4B 启动脚本](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...e3b669fd1919b12e9c30749cbb11becfd6a271ce)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Megatron-LM](https://github.com/NVIDIA/Megatron-LM/compare/b1a6f076993662664f824d1cb8e81e51cf572b8b...c7601db20cc4b4721f9cac67396da4b46ebb6152)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [verl 官方仓库](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [slime 官方仓库](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...8ec3d9edd9d19ac08e989770dad502f9e3d4db89)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [示例目录](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Qwen 数学 GRPO 示例](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Qwen3-4B 启动脚本](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...8ec3d9edd9d19ac08e989770dad502f9e3d4db89)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [OpenRLHF](https://github.com/OpenRLHF/OpenRLHF/compare/dc2a7ad326f619fc5a47737ea47d1920ce2c0b53...83b31eca3a5cf17afb46263cb33d518f519cffb9)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [AReaL](https://github.com/areal-project/AReaL/compare/2fad2d0e308fe631e70e971b97188ad5c5cc03cb...7d685f5c87abbadf5ade6df44ad2a2cb316f283c)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [slime fully_async 示例](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...e3b669fd1919b12e9c30749cbb11becfd6a271ce)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [verl-fully-async](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [verl-hybrid-flow](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...cc4a859f58bbab984339e570b9d7b8573e25f651)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [slime-agent-guide](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...e3b669fd1919b12e9c30749cbb11becfd6a271ce)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [AReaL](https://github.com/areal-project/AReaL/compare/2fad2d0e308fe631e70e971b97188ad5c5cc03cb...703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [slime fully_async 示例](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...8ec3d9edd9d19ac08e989770dad502f9e3d4db89)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [verl-fully-async](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [verl-hybrid-flow](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [slime-agent-guide](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...8ec3d9edd9d19ac08e989770dad502f9e3d4db89)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 
