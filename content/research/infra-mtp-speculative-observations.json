@@ -1,10 +1,10 @@
 {
   "version": 1,
   "topicId": "infra-mtp-speculative",
-  "checkedAt": "2026-12-07T11:32:19.028Z",
+  "checkedAt": "2026-12-14T17:24:18.234Z",
   "observations": {
     "infra-mtp-speculative-source-01": {
-      "checkedAt": "2026-12-07T11:32:19.028Z",
+      "checkedAt": "2026-12-14T17:24:18.234Z",
       "lastSuccessAt": "2026-11-02T09:30:15.065Z",
       "status": "error",
       "revision": "5689c2790c911a55c75825aac5166305df0b591d",
@@ -13,7 +13,7 @@
       "reason": "http-404"
     },
     "infra-mtp-speculative-source-03": {
-      "checkedAt": "2026-12-07T11:32:19.028Z",
+      "checkedAt": "2026-12-14T17:24:18.234Z",
       "lastSuccessAt": "2026-11-02T09:30:15.065Z",
       "status": "error",
       "revision": "5689c2790c911a55c75825aac5166305df0b591d",
@@ -22,7 +22,7 @@
       "reason": "http-404"
     },
     "infra-mtp-speculative-source-06": {
-      "checkedAt": "2026-12-07T11:32:19.028Z",
+      "checkedAt": "2026-12-14T17:24:18.234Z",
       "lastSuccessAt": "2026-11-02T09:30:15.065Z",
       "status": "error",
       "revision": "5689c2790c911a55c75825aac5166305df0b591d",
@@ -31,11 +31,11 @@
       "reason": "http-404"
     },
     "infra-mtp-speculative-source-07": {
-      "checkedAt": "2026-12-07T11:32:19.028Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.028Z",
+      "checkedAt": "2026-12-14T17:24:18.234Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.234Z",
       "status": "ok",
-      "revision": "c1cfda79fab0edf9994f48a5124dc504430925d8",
-      "sha256": "46b071a9810b5c6e794936ebc18c010d7ec64a14460c924da092b0d5728f95be",
+      "revision": "98a38a32ae3c89c8720eb1b8a551efade5a7cc05",
+      "sha256": "de07f381dd39135ab02c0f7c476a89040a6e45698120b4ccdeadcb5e5d35a593",
       "pendingReview": true
     }
   }

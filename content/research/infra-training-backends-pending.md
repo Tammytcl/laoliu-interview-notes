@@ -1,6 +1,6 @@
 # infra-training-backends 来源观察记录
 
-自动检测时间：2026-12-07T11:32:18.250Z
+自动检测时间：2026-12-14T17:24:16.170Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,12 +8,12 @@
 
 ## 待核对变化
 
-- [Lightning固定官方代码树](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Fabric固定代码入口](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Lightning固定DeepSpeed教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [固定strategy源码](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Lightning固定TP/FSDP教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [固定checkpoint教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Lightning固定官方代码树](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Fabric固定代码入口](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Lightning固定DeepSpeed教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [固定strategy源码](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Lightning固定TP/FSDP教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [固定checkpoint教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

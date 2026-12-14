@@ -1,11 +1,11 @@
 {
   "version": 1,
   "topicId": "post-training-interview-practice",
-  "checkedAt": "2026-12-07T11:32:26.468Z",
+  "checkedAt": "2026-12-14T17:24:26.682Z",
   "observations": {
     "code-escd": {
-      "checkedAt": "2026-12-07T11:32:26.468Z",
-      "lastSuccessAt": "2026-12-07T11:32:26.468Z",
+      "checkedAt": "2026-12-14T17:24:26.682Z",
+      "lastSuccessAt": "2026-12-14T17:24:26.682Z",
       "status": "ok",
       "revision": "befd0c0a582ec6efc055660467db95d522519591",
       "pendingReview": false

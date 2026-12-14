@@ -1,6 +1,6 @@
 # infra-distributed-parallelism 来源观察记录
 
-自动检测时间：2026-12-07T11:32:16.927Z
+自动检测时间：2026-12-14T17:24:14.668Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,9 +8,9 @@
 
 ## 待核对变化
 
-- [verl固定代码树](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...b75dd5f03e3292ea4c719f63aa7dc0146ab34a37)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [verl固定代码树](https://github.com/verl-project/verl/compare/8718ca30a3f002f93b7c4fd99b9b2506718681bc...6e278ed7f19cb8098dec27729f75d6ba22aab7f7)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 - [slime固定代码树](https://github.com/THUDM/slime/compare/8c17b676cb57af1d17ee4402e91e9209af84b60b...8ec3d9edd9d19ac08e989770dad502f9e3d4db89)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Megatron固定代码树](https://github.com/NVIDIA/Megatron-LM/compare/ef8cd10b8e34a94c9ad7452e7851f58337f353a0...c7601db20cc4b4721f9cac67396da4b46ebb6152)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Megatron固定代码树](https://github.com/NVIDIA/Megatron-LM/compare/ef8cd10b8e34a94c9ad7452e7851f58337f353a0...e3eeb84b033f903b945ca3c29ff04e91c2d257c8)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

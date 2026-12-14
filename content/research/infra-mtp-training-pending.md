@@ -1,6 +1,6 @@
 # infra-mtp-training 来源观察记录
 
-自动检测时间：2026-12-07T11:32:18.580Z
+自动检测时间：2026-12-14T17:24:17.698Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,7 +8,7 @@
 
 ## 待核对变化
 
-- [DeepSeekMultiTokenPredictorLayer.forward](https://github.com/vllm-project/vllm/compare/18c19eaf239f09bc2543637c73f3b2d05f9bf5c5...c1cfda79fab0edf9994f48a5124dc504430925d8)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [DeepSeekMultiTokenPredictorLayer.forward](https://github.com/vllm-project/vllm/compare/18c19eaf239f09bc2543637c73f3b2d05f9bf5c5...98a38a32ae3c89c8720eb1b8a551efade5a7cc05)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

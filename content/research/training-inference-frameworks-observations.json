@@ -1,91 +1,91 @@
 {
   "version": 1,
   "topicId": "training-inference-frameworks",
-  "checkedAt": "2026-12-07T11:32:15.856Z",
+  "checkedAt": "2026-12-14T17:24:13.556Z",
   "observations": {
     "source-02": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "c7601db20cc4b4721f9cac67396da4b46ebb6152",
+      "revision": "e3eeb84b033f903b945ca3c29ff04e91c2d257c8",
       "pendingReview": true
     },
     "source-05": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
       "revision": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
       "pendingReview": true
     },
     "source-04": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "pendingReview": true
     },
     "source-35": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
       "revision": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
       "pendingReview": true
     },
     "source-43": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
       "revision": "83b31eca3a5cf17afb46263cb33d518f519cffb9",
       "pendingReview": true
     },
     "source-44": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "703b8ceb2def44e1b35b8f4fd6e55c27c0aa12fc",
+      "revision": "c799c740c3f03a3be537f034a8acca1d716bed62",
       "pendingReview": true
     },
     "verl-fully-async": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "sha256": "33b355af32ab4892b5c532c0470b19349abb8b83cff51ed4d9f37939acc1669a",
       "pendingReview": true
     },
     "verl-hybrid-flow": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "sha256": "cdd49e29bc6733a9a32adaf2e72d37209834c75a6f052651101d6cb10a525d7a",
       "pendingReview": true
     },
     "slime-agent-guide": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
       "revision": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
       "sha256": "24b94a8bcdb58c1a4ea2fea481eba9a6696598737f050f0997666f3675304055",
       "pendingReview": true
     },
     "framework-ref-13": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "pendingReview": true
     },
     "framework-ref-14": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "pendingReview": true
     },
     "framework-ref-17": {
-      "checkedAt": "2026-12-07T11:32:15.856Z",
-      "lastSuccessAt": "2026-12-07T11:32:15.856Z",
+      "checkedAt": "2026-12-14T17:24:13.556Z",
+      "lastSuccessAt": "2026-12-14T17:24:13.556Z",
       "status": "ok",
       "revision": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
       "pendingReview": true

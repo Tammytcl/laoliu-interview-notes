@@ -1,20 +1,20 @@
 {
   "version": 1,
   "topicId": "agent-components-overview",
-  "checkedAt": "2026-12-07T11:32:20.529Z",
+  "checkedAt": "2026-12-14T17:24:19.876Z",
   "observations": {
     "agent-components-overview-06": {
-      "checkedAt": "2026-12-07T11:32:20.529Z",
-      "lastSuccessAt": "2026-12-07T11:32:20.529Z",
+      "checkedAt": "2026-12-14T17:24:19.876Z",
+      "lastSuccessAt": "2026-12-14T17:24:19.876Z",
       "status": "ok",
-      "sha256": "b242128adddf79e902959889b27462e22d3b2d66911f2e0694a91b798d19b4b0",
+      "sha256": "5addd21fe7fd26b80a6bcd7af544cdcd8db9208548cac58ad8b373fd8c877bcc",
       "pendingReview": true
     },
     "agent-components-overview-09": {
-      "checkedAt": "2026-12-07T11:32:20.529Z",
-      "lastSuccessAt": "2026-12-07T11:32:20.529Z",
+      "checkedAt": "2026-12-14T17:24:19.876Z",
+      "lastSuccessAt": "2026-12-14T17:24:19.876Z",
       "status": "ok",
-      "sha256": "21670e1a104af9e06adfebba7f1e4714f5f77a65e146924b14d74ec971831dd9",
+      "sha256": "f518d88e0c1035a6ccc3e220f67418ee7649f6328a5f80a279cef59f2170376f",
       "pendingReview": true
     }
   }

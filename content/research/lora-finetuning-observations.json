@@ -1,11 +1,11 @@
 {
   "version": 1,
   "topicId": "lora-finetuning",
-  "checkedAt": "2026-12-07T11:32:26.183Z",
+  "checkedAt": "2026-12-14T17:24:26.324Z",
   "observations": {
     "lora-finetuning-01": {
-      "checkedAt": "2026-12-07T11:32:26.183Z",
-      "lastSuccessAt": "2026-12-07T11:32:26.183Z",
+      "checkedAt": "2026-12-14T17:24:26.324Z",
+      "lastSuccessAt": "2026-12-14T17:24:26.324Z",
       "status": "ok",
       "sha256": "7026686674a3227a2f730dbb5766b33754c13d46f3e05f7675e424243cfff3d0",
       "pendingReview": false

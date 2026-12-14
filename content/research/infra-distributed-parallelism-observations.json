@@ -1,27 +1,27 @@
 {
   "version": 1,
   "topicId": "infra-distributed-parallelism",
-  "checkedAt": "2026-12-07T11:32:16.927Z",
+  "checkedAt": "2026-12-14T17:24:14.668Z",
   "observations": {
     "infra-distributed-parallelism-source-11": {
-      "checkedAt": "2026-12-07T11:32:16.927Z",
-      "lastSuccessAt": "2026-12-07T11:32:16.927Z",
+      "checkedAt": "2026-12-14T17:24:14.668Z",
+      "lastSuccessAt": "2026-12-14T17:24:14.668Z",
       "status": "ok",
       "revision": "8ec3d9edd9d19ac08e989770dad502f9e3d4db89",
       "pendingReview": true
     },
     "infra-distributed-parallelism-source-10": {
-      "checkedAt": "2026-12-07T11:32:16.927Z",
-      "lastSuccessAt": "2026-12-07T11:32:16.927Z",
+      "checkedAt": "2026-12-14T17:24:14.668Z",
+      "lastSuccessAt": "2026-12-14T17:24:14.668Z",
       "status": "ok",
-      "revision": "b75dd5f03e3292ea4c719f63aa7dc0146ab34a37",
+      "revision": "6e278ed7f19cb8098dec27729f75d6ba22aab7f7",
       "pendingReview": true
     },
     "infra-distributed-parallelism-source-12": {
-      "checkedAt": "2026-12-07T11:32:16.927Z",
-      "lastSuccessAt": "2026-12-07T11:32:16.927Z",
+      "checkedAt": "2026-12-14T17:24:14.668Z",
+      "lastSuccessAt": "2026-12-14T17:24:14.668Z",
       "status": "ok",
-      "revision": "c7601db20cc4b4721f9cac67396da4b46ebb6152",
+      "revision": "e3eeb84b033f903b945ca3c29ff04e91c2d257c8",
       "pendingReview": true
     }
   }

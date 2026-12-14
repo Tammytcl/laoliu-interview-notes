@@ -1,77 +1,77 @@
 {
   "version": 1,
   "topicId": "infra-mtp-serving",
-  "checkedAt": "2026-12-07T11:32:19.530Z",
+  "checkedAt": "2026-12-14T17:24:18.846Z",
   "observations": {
     "infra-mtp-serving-source-04": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "52dd39189390e7ec1ea0cef229a1eac27e11fe31",
-      "sha256": "076c81321778d6020ee4f198ce0a66163536f48a410989cdca9827c08769a12f",
+      "revision": "eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19",
+      "sha256": "17f5b62babcdf16c86c1f9b1c44ca73900314233bde599806bdf26505c949f31",
       "pendingReview": true
     },
     "infra-mtp-serving-source-02": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "c1cfda79fab0edf9994f48a5124dc504430925d8",
-      "sha256": "7deba77bb78b98bdc4e4356dce14dc29abde6d311bc48738b491f064c7eb3540",
+      "revision": "98a38a32ae3c89c8720eb1b8a551efade5a7cc05",
+      "sha256": "f289304498b4913b9fe3b9cd92c3cd0070e96e2e5b5cfeb7f8c579eb5260c2c3",
       "pendingReview": true
     },
     "infra-mtp-serving-source-03": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "c1cfda79fab0edf9994f48a5124dc504430925d8",
-      "sha256": "7deba77bb78b98bdc4e4356dce14dc29abde6d311bc48738b491f064c7eb3540",
+      "revision": "98a38a32ae3c89c8720eb1b8a551efade5a7cc05",
+      "sha256": "f289304498b4913b9fe3b9cd92c3cd0070e96e2e5b5cfeb7f8c579eb5260c2c3",
       "pendingReview": true
     },
     "infra-mtp-serving-source-01": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
       "revision": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
       "sha256": "0d2be8b8c9cb98f3f503f9aa029d1f2907282e68c7cf9429f9f6759ec52c8b23",
       "pendingReview": false
     },
     "infra-mtp-serving-source-07": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "52dd39189390e7ec1ea0cef229a1eac27e11fe31",
+      "revision": "eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19",
       "sha256": "a680ab5541c8223277575efa65284829153dfc892cfa7d370a273268816e1861",
       "pendingReview": true
     },
     "infra-mtp-serving-source-08": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "52dd39189390e7ec1ea0cef229a1eac27e11fe31",
-      "sha256": "6e930b675e887010be9451a8c2edead94a8f77fa03b7465c60bd0a4019cd32aa",
+      "revision": "eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19",
+      "sha256": "6a434d8affcc4f7cad22272c899db3470036318bd21c2c6087465c425908bcde",
       "pendingReview": true
     },
     "infra-mtp-serving-source-05": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "c1cfda79fab0edf9994f48a5124dc504430925d8",
+      "revision": "98a38a32ae3c89c8720eb1b8a551efade5a7cc05",
       "sha256": "d45eaafb928d310a6fac8b70a2fcc2e879b94a084ad985def9eb71e423517100",
       "pendingReview": true
     },
     "infra-mtp-serving-source-06": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "52dd39189390e7ec1ea0cef229a1eac27e11fe31",
-      "sha256": "63979f474b3729f28e3bc7d7502fecd6b3def115d11ad95e018d4ed7b866316e",
+      "revision": "eb6e9b06eb63b77c6acf7c5cb750cecf227c8d19",
+      "sha256": "ead610240146fb83de4460c9c537db8e566ca966d49c45d6493b32e6588ed58d",
       "pendingReview": true
     },
     "infra-mtp-serving-source-09": {
-      "checkedAt": "2026-12-07T11:32:19.530Z",
-      "lastSuccessAt": "2026-12-07T11:32:19.530Z",
+      "checkedAt": "2026-12-14T17:24:18.846Z",
+      "lastSuccessAt": "2026-12-14T17:24:18.846Z",
       "status": "ok",
-      "revision": "c1cfda79fab0edf9994f48a5124dc504430925d8",
+      "revision": "98a38a32ae3c89c8720eb1b8a551efade5a7cc05",
       "sha256": "6fa2cdba2d998d4f5d0766931cacb4100b54da7cf125a8fa19f40a12942f5cf8",
       "pendingReview": true
     }

@@ -1,6 +1,6 @@
 # infra-checkpoint-formats 来源观察记录
 
-自动检测时间：2026-12-07T11:32:17.615Z
+自动检测时间：2026-12-14T17:24:15.540Z
 
 这是来源变化的候选账本。正文核对日期、固定版本和结论不会由检测脚本覆盖。仓库 commit 更新可能与本文无关；需要阅读差异后再判断。
 
@@ -8,8 +8,8 @@
 
 ## 待核对变化
 
-- [固定格式说明](https://github.com/safetensors/safetensors/compare/e246a2560645b7525f5775669ed816eb57c5bcc8...615b0d146c2a9265f7fc62dc75393e2d47a1957f)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
-- [Lightning固定checkpoint教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...45d4dcc62346c83f8184cfc11e5c83001447fc99)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [固定格式说明](https://github.com/safetensors/safetensors/compare/e246a2560645b7525f5775669ed816eb57c5bcc8...cb43e034dda24f47f664e96f02c39455905aa5a0)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
+- [Lightning固定checkpoint教程](https://github.com/Lightning-AI/pytorch-lightning/compare/84df182f50ab34301aabb3c0eb4031815bfb413d...7333bd6b4c22de226223b27f5ed918e7e7833f69)：与正文核对基线有差异；核查受影响段落、支持组合、源码入口和示例。
 
 ## 抓取失败
 

@@ -1,18 +1,18 @@
 {
   "version": 1,
   "topicId": "infra-ai-accelerators",
-  "checkedAt": "2026-12-07T11:32:18.467Z",
+  "checkedAt": "2026-12-14T17:24:16.415Z",
   "observations": {
     "infra-ai-accelerators-source-06": {
-      "checkedAt": "2026-12-07T11:32:18.467Z",
-      "lastSuccessAt": "2026-12-07T11:32:18.467Z",
+      "checkedAt": "2026-12-14T17:24:16.415Z",
+      "lastSuccessAt": "2026-12-14T17:24:16.415Z",
       "status": "ok",
       "sha256": "ccdffc064731cc160016f4c7a77ecfa37983038bcaf60e39190ba4175b39c7c8",
       "pendingReview": false
     },
     "infra-ai-accelerators-source-05": {
-      "checkedAt": "2026-12-07T11:32:18.467Z",
-      "lastSuccessAt": "2026-12-07T11:32:18.467Z",
+      "checkedAt": "2026-12-14T17:24:16.415Z",
+      "lastSuccessAt": "2026-12-14T17:24:16.415Z",
       "status": "ok",
       "sha256": "ad8ed65e64974278670d8e6904c0e3020391027925e339bf28e75fdfe2d307d7",
       "pendingReview": false
